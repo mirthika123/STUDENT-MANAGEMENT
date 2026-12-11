@@ -1,0 +1,6 @@
+{
+  "name": "Student Management — Sortable Data Table",
+  "description": "Enterprise Student Management Dashboard featuring an accessible, reusable multi-column Sortable Data Table component.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
